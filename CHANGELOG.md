@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0](https://github.com/JoshuaKGoldberg/console-table-without-index/compare/0.2.0...0.3.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#791](https://github.com/JoshuaKGoldberg/console-table-without-index/issues/791)) ([1562b74](https://github.com/JoshuaKGoldberg/console-table-without-index/commit/1562b742e215fbf2adb25beb43a5d8380494c7f3)), closes [#790](https://github.com/JoshuaKGoldberg/console-table-without-index/issues/790), references [#745](https://github.com/JoshuaKGoldberg/console-table-without-index/issues/745)
+
 ## [0.2.0](https://github.com/JoshuaKGoldberg/console-table-without-index/compare/0.1.2...0.2.0) (2026-11-24)
 
 ### Features
