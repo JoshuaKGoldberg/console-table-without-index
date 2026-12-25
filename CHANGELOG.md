@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.1](https://github.com/JoshuaKGoldberg/console-table-without-index/compare/0.3.0...0.3.1) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency string-width to v9 ([#745](https://github.com/JoshuaKGoldberg/console-table-without-index/issues/745)) ([c0edd39](https://github.com/JoshuaKGoldberg/console-table-without-index/commit/c0edd39c1cd7b3799994bb7d0244ec88e6ae0031))
+
 ## [0.3.0](https://github.com/JoshuaKGoldberg/console-table-without-index/compare/0.2.0...0.3.0) (2026-12-25)
 
 ### Features
